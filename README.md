@@ -1,63 +1,139 @@
-# Projet : Bort (Smart fishing port)
+# 🚀 Bort — Smart Fishing Port
 
-## Description
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-C++11-blue.svg" />
+  <img src="https://img.shields.io/badge/Qt-Widgets-green.svg" />
+  <img src="https://img.shields.io/badge/Database-Oracle-red.svg" />
+  <img src="https://img.shields.io/badge/Build-MinGW-orange.svg" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg" />
+</p>
 
-Ce projet est une application desktop développée en C++ avec Qt Creator permettant la gestion d’un port de pêche intelligent.  
-L’application inclut la gestion des zones de pêche, des utilisateurs, ainsi que des données liées aux stocks et clients.  
-Le système permet d’effectuer des opérations CRUD (création, lecture, mise à jour et suppression) sur les différentes entités.  
-Une base de données Oracle est utilisée pour stocker les informations de manière persistante.  
-Le projet s’inscrit dans une logique de digitalisation et de supervision d’un port moderne.  
-Une interface graphique intuitive a été conçue pour faciliter l’utilisation.
+---
 
-## Technologies utilisées
+## 📌 Overview
 
-Frontend (UI) : Qt (Qt Widgets, Qt Designer)  
-Backend : C++ (Qt Framework)  
-Base de données : Oracle SQL Developer  
-Autres : QSS (style personnalisé), Git/GitHub
+**Bort** is a desktop application developed in **C++ (C++11) with Qt Creator**, designed to simulate and manage a **Smart Fishing Port System**.
 
-## Prérequis
+It provides a modern digital solution for managing:
+- 🌊 Fishing zones
+- 👤 Users (clients, staff, administrators)
+- 📦 Stock & resources management
 
-- Qt
-- Compilateur C++ (MinGW)
-- Oracle SQL Developer / Oracle Database
-- Git
-  -QSS
+The system implements full **CRUD operations (Create, Read, Update, Delete)** to ensure dynamic and efficient data handling.
 
-## Installation
+A robust **Oracle Database** is used to ensure secure and persistent data storage.
+
+The UI is built using **Qt Widgets** and enhanced with **QSS styling** for a modern and intuitive user experience.
+
+---
+
+## 🎯 Project Goals
+
+- Digitalize port management operations
+- Centralize fishing zone and resource tracking
+- Provide a clean and interactive desktop interface
+- Ensure data reliability through Oracle DB integration
+
+---
+
+## 🧰 Tech Stack
+
+| Layer | Technology |
+|------|------------|
+| Language | C++ (C++11) |
+| UI Framework | Qt Widgets (Qt Creator) |
+| Database | Oracle SQL Developer |
+| Compiler | MinGW (GCC) |
+| Styling | Qt Style Sheets (QSS) |
+| Version Control | Git / GitHub |
+
+---
+
+## ⚙️ Prerequisites
+
+Before running the project, ensure you have:
+
+- Qt Creator (Qt 5.x recommended)
+- MinGW Compiler (bundled with Qt or standalone)
+- Oracle Database + SQL Developer
+- Oracle Qt Driver (QOCI)
+- Git installed
+
+---
+
+## 📥 Installation
 
 ```bash
 git clone https://github.com/fatmaelmili/Esprit-PI-2A2-2526-BORT.git
-cd ton-projet
+cd Esprit-PI-2A2-2526-BORT
 ```
 
-Ouvrir le projet avec Qt Creator :
+---
 
-- File → Open File or Project → sélectionner le fichier `.pro`
+## 📂 Project Opening
 
-## Lancement
+1. Open **Qt Creator**
+2. Click **File → Open File or Project**
+3. Select the `.pro` file
+4. Configure kit (MinGW recommended)
 
-Dans Qt Creator :
+---
 
-- Cliquer sur Run (▶)
+## ▶️ Running the Project
 
-Ou en ligne de commande :
+Inside Qt Creator:
+- Click **Run (▶)**
+
+---
+
+## 🗄️ Database Configuration
+
+Set your Oracle database credentials in the configuration file:
+
+```
+DB_HOST=localhost
+DB_NAME=your_database_name
+DB_USER=your_username
+DB_PASSWORD=your_password
+```
+
+---
+
+## 🧪 Build (Manual Option)
 
 ```bash
-cmake
-make
-./NomDuProjet
+qmake
+mingw32-make
 ```
 
-## Variables d'environnement
+---
 
-Configurer la connexion à la base de données :
+## 🎥 Demo
 
-DB_HOST=localhost  
-DB_NAME=le_nom_de_votre_base
-DB_USER=votre_nom
-DB_PASSWORD=votre_password
+👉 https://www.youtube.com/watch?v=Ps3Ip5llBog
 
-## Démo
+---
 
-Vidéo : https://www.youtube.com/watch?v=Ps3Ip5llBog
+## 🏆 Key Features
+
+- ✔ Full CRUD system
+- ✔ Real-time data management
+- ✔ Oracle database integration
+- ✔ Responsive Qt UI
+- ✔ Styled modern interface (QSS)
+- ✔ Modular C++ architecture
+
+---
+
+## 📌 Notes
+
+- Developed using **C++11 standard**
+- Fully compatible with **Windows (MinGW)**
+- Designed for academic presentation & real-world simulation
+- Structured for scalability and maintainability
+
+---
+
+<p align="center">
+  <b>Made with 💡 for Smart Port Innovation</b>
+</p>
