@@ -129,6 +129,7 @@ include_directories(${OpenCV_INCLUDE_DIRS})
 add_executable(Bort main.cpp)
 
 target_link_libraries(Bort ${OpenCV_LIBS})
+```
 ##▶️ Build Commands
 mkdir build
 cd build
@@ -142,6 +143,7 @@ LIBS += -LC:/opencv/build/x64/vc15/lib \
         -lopencv_imgproc \
         -lopencv_highgui \
         -lopencv_imgcodecs
+
 ## 📂 Project Opening
 
 1. Open **Qt Creator**
