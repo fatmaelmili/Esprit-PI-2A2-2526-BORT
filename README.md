@@ -16,8 +16,9 @@
 
 It provides a modern digital solution for managing:
 - 🌊 Fishing zones
-- 👤 Users (clients, staff, administrators)
-- 📦 Stock & resources management
+- 👤 Staff 
+- 👤clients
+- 📦 Stock & Equipments management
 
 The system implements full **CRUD operations (Create, Read, Update, Delete)** to ensure dynamic and efficient data handling.
 
