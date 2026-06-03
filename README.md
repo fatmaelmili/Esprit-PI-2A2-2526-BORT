@@ -70,7 +70,78 @@ cd Esprit-PI-2A2-2526-BORT
 ```
 
 ---
+---
 
+## 🖼️ OpenCV Integration (Optional Advanced Feature)
+
+To extend the capabilities of the system, **OpenCV** can be integrated for image processing and smart visual analysis.
+
+This module is optional but allows future upgrades toward:
+- 🎥 Camera-based monitoring of fishing zones  
+- 🌊 Water level detection using image analysis  
+- 🤖 Smart detection systems (AI-ready extension)  
+- 📊 Visual surveillance and data processing  
+
+---
+
+## 📥 OpenCV Installation
+
+### 🔹 Step 1 — Download OpenCV
+Download the official prebuilt version from:
+https://opencv.org/releases/
+
+Choose a Windows package such as:
+`opencv-4.x.x-vc14_vc15.exe`
+
+---
+
+### 🔹 Step 2 — Extract OpenCV
+
+Extract the archive to a simple directory:
+C:\opencv
+After extraction, you should see:
+C:\opencv\build\x64\vc15\
+## ⚙️ Environment Configuration
+
+### 🔹 Add OpenCV to System PATH
+
+Add the following path to your Windows environment variables:
+C:\opencv\build\x64\vc15\bin
+
+This step ensures that OpenCV DLLs are accessible at runtime.
+
+---
+
+## 🧠 CMake Configuration (Optional Advanced Build)
+
+If you are compiling OpenCV separately or using external modules:
+
+```cmake
+cmake_minimum_required(VERSION 3.10)
+project(BortSmartPort)
+
+set(CMAKE_CXX_STANDARD 11)
+
+find_package(OpenCV REQUIRED)
+
+include_directories(${OpenCV_INCLUDE_DIRS})
+
+add_executable(Bort main.cpp)
+
+target_link_libraries(Bort ${OpenCV_LIBS})
+##▶️ Build Commands
+mkdir build
+cd build
+cmake ..
+cmake --build .
+
+INCLUDEPATH += C:/opencv/build/include
+
+LIBS += -LC:/opencv/build/x64/vc15/lib \
+        -lopencv_core \
+        -lopencv_imgproc \
+        -lopencv_highgui \
+        -lopencv_imgcodecs
 ## 📂 Project Opening
 
 1. Open **Qt Creator**
@@ -106,6 +177,10 @@ DB_PASSWORD=your_password
 qmake
 mingw32-make
 ```
+mkdir build && cd build
+cmake ..
+make
+./nom-executable
 
 ---
 
